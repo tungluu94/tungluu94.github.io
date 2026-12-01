@@ -1,4 +1,32 @@
 papers:
+  - name: sire
+    title:
+      name: 'Synthesizing Suboptimal Behaviors with World Models for Robotic Progress Reward Learning'
+      link: ''
+    authors:
+      - me: true
+      - name: Hwanhee Kim
+        href: 'https://khhandrea.github.io/'
+      - name: Chang D. Yoo
+        href: 'https://sanctusfactory.com/family.php'
+        star: false
+    conference:
+      name: 'Under Review'
+    description: >-
+      Reliable robotic reward models are essential for evaluating robot executions and improving policies from unlabeled, mixed-quality rollouts. Vision-Language Models offer a promising foundation for such reward models, but real failure data is costly and unsafe to collect, so models trained primarily on successful demonstrations tend to over-reward failed executions. Inspired by advances in World Foundation Models (WFMs), we present Suboptimal Imagination for REward learning (SIRE), a progress reward learning framework that synthesizes negative supervision from existing demonstrations without collecting failure data. By rolling out a WFM from demonstration states with both demonstrated and perturbed actions, SIRE imagines paired successful and suboptimal behaviors, filters unfaithful generations through automated verification, and uses the verified pairs to supervise progress prediction with a pairwise preference objective. Experiments on held-out LIBERO tasks in simulation demonstrate that SIRE improves outcome discrimination over the same reward model trained without imagined data while preserving progress alignment. We also show that filtering mixed-quality rollouts with SIRE for policy learning yields higher task success rates than training on all rollouts or filtering with prior reward models.
+    links:
+#    - name: arXiv
+#      href: 'https://arxiv.org/abs/2606.16856v1'
+#    - name: openreview
+#      href: 'https://openreview.net/forum?id=G8LVO5easu'
+#    - name: website
+#      href: 'https://votp2026.github.io/'
+#    - name: code
+#      href: 'https://github.com/tunglm2203/votp'
+    img2: false
+    nogif: true
+    highlighted: true
+################################################################################################################
   - name: pgpg
     title:
       name: 'Progress-Guided Preference Generation for Aligning Generative Control Policies'
